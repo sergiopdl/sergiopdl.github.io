@@ -1,4 +1,5 @@
 ---
+description: "Upcoming and past travel by Sergio Ponce de Leon for research conferences, talks, and scientific discussions."
 permalink: /travels/
 title: "Travels"
 author_profile: true

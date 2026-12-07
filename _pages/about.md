@@ -1,4 +1,5 @@
 ---
+description: "Sergio Ponce de Leon’s academic and professional journey through cognitive science, consciousness research, human-computer interaction, and applied AI."
 permalink: /about-me/
 title: "About me"
 author_profile: true

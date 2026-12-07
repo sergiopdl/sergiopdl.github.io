@@ -1,4 +1,5 @@
 ---
+description: "Books Sergio Ponce de Leon is reading and has read, spanning consciousness, philosophy, science, and product development."
 permalink: /books-im-reading/
 title: "Books I'm reading"
 author_profile: true

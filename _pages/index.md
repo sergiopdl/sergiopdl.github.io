@@ -1,4 +1,5 @@
 ---
+description: "Sergio Ponce de Leon, PhD: interdisciplinary research in consciousness, AI interpretability and alignment, complex systems, and philosophy."
 permalink: /
 title: "Consciousness and AI researcher"
 author_profile: true
